@@ -1,4 +1,4 @@
-# Yapily (yapily)
+# Yapily
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,260 +66,199 @@
 
 Yapily is a UK-headquartered Open Banking platform that exposes a single REST API across 2,000+ banks in the UK and 18+ European countries. The platform provides AISP (Account Information) and PISP (Payment Initiation) capabilities, Variable Recurring Payments (VRP), transaction enrichment (Data Plus), Account Validation, and Hosted Payment/Consent Pages. Yapily Connect Ltd is FCA-authorised in the UK and Yapily Connect UAB is authorised by the Bank of Lithuania for EU coverage, allowing customers to launch without holding their own PSD2 permissions.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/yapily/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/yapily/refs/heads/main/apis.yml)
+**Areas:** Open Banking · AISP · PISP · Payments · Account Information · Variable Recurring Payments · Financial Services · PSD2 · FCA · Berlin Group · United Kingdom · Europe
 
-## Tags
+## Yapily on APIs.io
 
-- Open Banking
-- AISP
-- PISP
-- Payments
-- Account Information
-- Variable Recurring Payments
-- Financial Services
-- PSD2
-- FCA
-- Berlin Group
-- UK
-- Europe
-- FinTech
+Everything profiled for Yapily is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/yapily/](https://apis.io/providers/yapily/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (16)
 
-- **Created:** Sun May 24 2026 20:00:00 GMT-0400 (Eastern Daylight Time)
-- **Modified:** Sun May 24 2026 20:00:00 GMT-0400 (Eastern Daylight Time)
+- [Yapily Institutions API](https://apis.io/apis/yapily/yapily-institutions-api/) — Discover and inspect the 2,000+ supported UK and European banks (ASPSPs), including supported features, payment methods, countries, BIC/BBAN identifiers,…
+- [Yapily Consents and Authorisations API](https://apis.io/apis/yapily/yapily-consents-api/) — Create, retrieve, revoke, and re-authorise PSD2 consents for AIS and PIS interactions across UK Open Banking and Berlin Group ASPSPs. Supports redirect,…
+- [Yapily Payments API (PIS)](https://apis.io/apis/yapily/yapily-payments-api/) — Payment Initiation Service Provider (PISP) endpoints for initiating single, scheduled, periodic, bulk, and international payments directly from a customer's…
+- [Yapily Data Plus API](https://apis.io/apis/yapily/yapily-data-plus-api/) — Transaction enrichment endpoints providing merchant detection, MCC categorisation, and spending insights across consumer and business accounts.
+- [Yapily Application Beneficiaries API](https://apis.io/apis/yapily/yapily-application-beneficiaries-api/) — Application Beneficiaries Endpoints
+- [Yapily Application Management API](https://apis.io/apis/yapily/yapily-application-management-api/) — Application Management endpoints help with creating and managing client sub-applications.
+- [Yapily Authorisations API](https://apis.io/apis/yapily/yapily-authorisations-api/) — Before calling [Financial Data](#yapily-api-financial-data) or [Payments](#yapily-api-payments) endpoints, a consent from an end-user must be obtained.…
+- [Yapily Constraints API](https://apis.io/apis/yapily/yapily-constraints-api/) — The constraints endpoints can be used to retrieve institution specific data requirements and rules that will apply when performing other operations.
+- [Yapily Financial Data API](https://apis.io/apis/yapily/yapily-financial-data-api/) — In order to access a user's Financial Data, you are required to request an [Authorisation](#tag/Authorisations) from the user to share the account…
+- [Yapily Hosted Consent Pages API](https://apis.io/apis/yapily/yapily-hosted-consent-pages-api/) — Hosted Consent Pages endpoints for data products
+- [Yapily Hosted Payment Pages API](https://apis.io/apis/yapily/yapily-hosted-payment-pages-api/) — Hosted Payment Pages endpoints for payments products
+- [Yapily Notifications API](https://apis.io/apis/yapily/yapily-notifications-api/) — The Notifications endpoints provide an interactive way for user to receive notifications according to different event-types. This feature is currently in…
+- [Yapily User Beneficiaries API](https://apis.io/apis/yapily/yapily-user-beneficiaries-api/) — User Beneficiaries Endpoints
+- [Yapily Users API](https://apis.io/apis/yapily/yapily-users-api/) — The Users endpoints are used to manage each user (otherwise known as the PSU) in Yapily. Each user belongs to an Application and as a consequence, so do…
+- [Yapily Variable Recurring Payments API](https://apis.io/apis/yapily/yapily-variable-recurring-payments-api/) — Variable Recurring Payments enables transfer of money between accounts held by the same person or transfer of money for business payments. In order to make…
+- [Yapily Webhooks API](https://apis.io/apis/yapily/yapily-webhooks-api/) — Webhook endpoints
 
-## APIs
+### Published properties
 
-### Yapily Platform API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Manage Applications, Users, Webhooks, Notifications, and Constraints that govern how downstream AIS/PIS interactions operate on the Yapily Open Banking platform.
+#### Agentic access (1)
 
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Yapily Agentic Access](https://apis.io/agentic-access/yapily/yapily-agentic-access/)
 
-- Applications
-- Users
-- Webhooks
-- Notifications
-- Constraints
-- Platform
+#### JSON Schema (6)
 
-#### Properties
+The data models the API reads and writes.
 
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-platform-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-platform-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-platform-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Yapily Account](https://apis.io/schemas/yapily/yapily-account/)
+- [Yapily AccountBalance](https://apis.io/schemas/yapily/yapily-account-balance/)
+- [Yapily Consent](https://apis.io/schemas/yapily/yapily-consent/)
+- [Yapily Institution](https://apis.io/schemas/yapily/yapily-institution/)
+- [Yapily PaymentResponse](https://apis.io/schemas/yapily/yapily-payment-response/)
+- [Yapily Transaction](https://apis.io/schemas/yapily/yapily-transaction/)
 
-### Yapily Institutions API
+#### JSON Structure (2)
 
-Discover and inspect the 2,000+ supported UK and European banks (ASPSPs), including supported features, payment methods, countries, BIC/BBAN identifiers, media assets, and authentication mechanisms.
+Data models expressed in JSON Structure.
 
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
+- [Yapily Account Structure](https://apis.io/json-structure/yapily/yapily-account-structure/)
+- [Yapily Payment Structure](https://apis.io/json-structure/yapily/yapily-payment-structure/)
 
-#### Tags
+#### JSON-LD (1)
 
-- Institutions
-- ASPSP
-- Open Banking
+Linked-data contexts for the provider's vocabulary.
 
-#### Properties
+- [Yapily Context](https://apis.io/jsonld/yapily/yapily-context/)
 
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-institutions-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-institutions-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-institutions-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/yapily-institution-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Example](examples/yapily-get-institutions-example.json)
+#### Vocabulary (1)
 
-### Yapily Consents and Authorisations API
+The provider's domain terms, defined.
 
-Create, retrieve, revoke, and re-authorise PSD2 consents for AIS and PIS interactions across UK Open Banking and Berlin Group ASPSPs. Supports redirect, embedded, and decoupled flows.
+- [Yapily Open Banking Vocabulary](https://apis.io/vocabularies/yapily/yapily-vocabulary/)
 
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
+#### Examples (3)
 
-#### Tags
+Example requests and responses.
 
-- Consents
-- Authorisations
-- PSD2
-- Open Banking
+- [Yapily Create Payment Example](https://apis.io/examples/yapily/yapily-create-payment-example/)
+- [Yapily Get Account Transactions Example](https://apis.io/examples/yapily/yapily-get-account-transactions-example/)
+- [Yapily Get Institutions Example](https://apis.io/examples/yapily/yapily-get-institutions-example/)
 
-#### Properties
+#### Collections (21)
 
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-consents-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-consents-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-consents-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/yapily-consent-schema.json) — [JSON Schema](https://json-schema.org/specification)
+Postman and Open Collection request collections.
 
-### Yapily Data Access API (AIS)
+- [Yapily Beneficiaries Application Beneficiaries API](https://apis.io/collections/yapily/open-yapily-application-beneficiaries-api/)
+- [Yapily Beneficiaries Application Beneficiaries Application Management API](https://apis.io/collections/yapily/open-yapily-application-management-api/)
+- [Yapily Beneficiaries Application Beneficiaries Authorisations API](https://apis.io/collections/yapily/open-yapily-authorisations-api/)
+- [Yapily Beneficiaries API](https://apis.io/collections/yapily/open-yapily-beneficiaries-api/)
+- [Yapily Beneficiaries Application Beneficiaries Consents API](https://apis.io/collections/yapily/open-yapily-consents-api/)
+- [Yapily Beneficiaries Application Beneficiaries Constraints API](https://apis.io/collections/yapily/open-yapily-constraints-api/)
+- [Yapily Data Access API (AIS)](https://apis.io/collections/yapily/open-yapily-data-api/)
+- [Yapily Beneficiaries Application Beneficiaries Data Plus API](https://apis.io/collections/yapily/open-yapily-data-plus-api/)
+- [Yapily Beneficiaries Application Beneficiaries Financial Data API](https://apis.io/collections/yapily/open-yapily-financial-data-api/)
+- [Yapily Beneficiaries Application Beneficiaries Hosted Consent Pages API](https://apis.io/collections/yapily/open-yapily-hosted-consent-pages-api/)
+- [Yapily Hosted Pages API](https://apis.io/collections/yapily/open-yapily-hosted-pages-api/)
+- [Yapily Beneficiaries Application Beneficiaries Hosted Payment Pages API](https://apis.io/collections/yapily/open-yapily-hosted-payment-pages-api/)
+- [Yapily Beneficiaries Application Beneficiaries Institutions API](https://apis.io/collections/yapily/open-yapily-institutions-api/)
+- [Yapily Beneficiaries Application Beneficiaries Notifications API](https://apis.io/collections/yapily/open-yapily-notifications-api/)
+- [Yapily Beneficiaries Application Beneficiaries Payments API](https://apis.io/collections/yapily/open-yapily-payments-api/)
+- [Yapily Platform API](https://apis.io/collections/yapily/open-yapily-platform-api/)
+- [Yapily Beneficiaries Application Beneficiaries User Beneficiaries API](https://apis.io/collections/yapily/open-yapily-user-beneficiaries-api/)
+- [Yapily Beneficiaries Application Beneficiaries Users API](https://apis.io/collections/yapily/open-yapily-users-api/)
+- [Yapily Beneficiaries Application Beneficiaries Variable Recurring Payments API](https://apis.io/collections/yapily/open-yapily-variable-recurring-payments-api/)
+- [Yapily Variable Recurring Payments API](https://apis.io/collections/yapily/open-yapily-vrp-api/)
+- [Yapily Beneficiaries Application Beneficiaries Webhooks API](https://apis.io/collections/yapily/open-yapily-webhooks-api/)
 
-Account Information Service Provider (AISP) endpoints for retrieving accounts, balances, transactions, identity, beneficiaries, scheduled payments, standing orders, direct debits, and statements with active end-user consent. Supports cursor pagination on transactions.
+#### Governance rules (2)
 
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
+Spectral rulesets for the provider's contracts.
 
-#### Tags
+- [Yapily — jsonschema rules](https://apis.io/rules/yapily/yapily-jsonschema-spectral-rules/)
+- [Yapily API Rules](https://apis.io/rules/yapily/yapily-rules/)
 
-- Account Information
-- AISP
-- Accounts
-- Balances
-- Transactions
-- Identity
-- Open Banking
+#### Security (2)
 
-#### Properties
+Authentication, trust centre, and vulnerability disclosure.
 
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-data-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-data-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-data-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/yapily-account-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/yapily-transaction-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/yapily-account-balance-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/yapily-account-structure.json)
-- [JSON-LD](json-ld/yapily-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Example](examples/yapily-get-account-transactions-example.json)
+- [Yapily Authentication](https://apis.io/security/yapily/yapily-authentication/)
+- [Yapily Domain Security](https://apis.io/security/yapily/yapily-domain-security/)
 
-### Yapily Payments API (PIS)
+#### Plans and pricing (1)
 
-Payment Initiation Service Provider (PISP) endpoints for initiating single, scheduled, periodic, bulk, and international payments directly from a customer's bank account. Single-use consent per payment.
+Published plans, tiers and prices.
 
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
+- [Yapily Plans Pricing](https://apis.io/plans/yapily/yapily-plans-pricing/)
 
-#### Tags
+#### Rate limits (1)
 
-- Payments
-- PISP
-- Payment Initiation
-- Open Banking
-- PSD2
+Published request limits.
 
-#### Properties
+- [Yapily Rate Limits](https://apis.io/rate-limits/yapily/yapily-rate-limits/)
 
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-payments-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-payments-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-payments-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/yapily-payment-response-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/yapily-payment-structure.json)
-- [Example](examples/yapily-create-payment-example.json)
+#### FinOps (1)
 
-### Yapily Variable Recurring Payments API
+What the API costs to run, by operation.
 
-Variable Recurring Payments (VRP) endpoints for sweeping and commercial VRP including consent creation, funds confirmation, and payment execution under an active VRP consent.
+- [Yapily Finops](https://apis.io/finops/yapily/yapily-finops/)
 
-- **Human URL:** [https://docs.yapily.com/payments/vrps/additional-information](https://docs.yapily.com/payments/vrps/additional-information)
-- **Base URL:** `https://api.yapily.com`
+## Where to find this API
 
-#### Tags
-
-- Variable Recurring Payments
-- VRP
-- Sweeping
-- Open Banking
-- Payments
-
-#### Properties
-
-- [Documentation](https://docs.yapily.com/payments/vrps/additional-information)
-- [OpenAPI](openapi/yapily-vrp-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-vrp-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-vrp-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Yapily Hosted Pages API
-
-Yapily-hosted UI flows for payment initiation and consent capture, including Pay By Link, single and bulk payments, VRP consent, and AIS consent capture — so customers don't have to build their own consent UI.
-
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
-
-#### Tags
-
-- Hosted Pages
-- Pay By Link
-- Consent UI
-- Open Banking
-
-#### Properties
-
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-hosted-pages-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-hosted-pages-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-hosted-pages-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Yapily Data Plus API
-
-Transaction enrichment endpoints providing merchant detection, MCC categorisation, and spending insights across consumer and business accounts.
-
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
-
-#### Tags
-
-- Enrichment
-- Categorisation
-- Merchant Detection
-- Insights
-- Open Banking
-
-#### Properties
-
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-data-plus-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-data-plus-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-data-plus-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Yapily Beneficiaries API
-
-Application-level and user-level beneficiary management endpoints to speed up repeat payment flows with reusable counterparties.
-
-- **Human URL:** [https://docs.yapily.com/api/reference/](https://docs.yapily.com/api/reference/)
-- **Base URL:** `https://api.yapily.com`
-
-#### Tags
-
-- Beneficiaries
-- Payments
-- Open Banking
-
-#### Properties
-
-- [Documentation](https://docs.yapily.com/)
-- [OpenAPI](openapi/yapily-beneficiaries-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yapily-beneficiaries-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yapily-beneficiaries-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.yapily.com/)
 - [Documentation](https://docs.yapily.com/)
-- [Getting Started](https://docs.yapily.com/getting-started/overview)
-- [GitHub Organization](https://github.com/yapily)
-- [Source Code](https://github.com/yapily/yapily-openapi)
-- [SDK](https://github.com/yapily/yapily-sdk-java)
-- [SDK](https://github.com/yapily/yapily-sdk-python)
-- [SDK](https://github.com/yapily/yapily-sdk-nodejs)
-- [Tools](https://github.com/yapily/helm-charts)
-- [Tools](https://github.com/yapily/yapily-mulesoft-connector)
-- [Tools](https://github.com/yapily/registration-scripts)
-- [Samples](https://github.com/yapily/yapily-demo-pisp-flutter)
+- [Getting started](https://docs.yapily.com/getting-started/overview)
 - [Pricing](https://www.yapily.com/pricing)
-- [Plans](plans/yapily-plans-pricing.yml)
-- [Rate Limits](rate-limits/yapily-rate-limits.yml)
-- [Fin Ops](finops/yapily-finops.yml)
-- [Spectral Rules](rules/yapily-rules.yml)
-- [Vocabulary](vocabulary/yapily-vocabulary.yml)
+- [Blog](https://www.yapily.com/blog)
+- [GitHub](https://github.com/yapily)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** info@apievangelist.com
+**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 68.4 |
+| Contract governance | 27.3 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 52.4 |
+| Access clarity | 18.4 |
+
+**Agent readiness 37.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 16.5** — Banking & Open Finance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/yapily/](https://apis.io/providers/yapily/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Yapily: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/yapily/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
