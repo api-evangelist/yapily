@@ -72,7 +72,7 @@ Yapily is a UK-headquartered Open Banking platform that exposes a single REST AP
 
 Everything profiled for Yapily is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/yapily/](https://apis.io/providers/yapily/)** — or go straight to one of the APIs or properties below.
 
-### APIs (16)
+### APIs (17)
 
 - [Yapily Institutions API](https://apis.io/apis/yapily/yapily-institutions-api/) — Discover and inspect the 2,000+ supported UK and European banks (ASPSPs), including supported features, payment methods, countries, BIC/BBAN identifiers,…
 - [Yapily Consents and Authorisations API](https://apis.io/apis/yapily/yapily-consents-api/) — Create, retrieve, revoke, and re-authorise PSD2 consents for AIS and PIS interactions across UK Open Banking and Berlin Group ASPSPs. Supports redirect,…
@@ -90,10 +90,17 @@ Everything profiled for Yapily is published on APIs.io rather than in this repos
 - [Yapily Users API](https://apis.io/apis/yapily/yapily-users-api/) — The Users endpoints are used to manage each user (otherwise known as the PSU) in Yapily. Each user belongs to an Application and as a consequence, so do…
 - [Yapily Variable Recurring Payments API](https://apis.io/apis/yapily/yapily-variable-recurring-payments-api/) — Variable Recurring Payments enables transfer of money between accounts held by the same person or transfer of money for business payments. In order to make…
 - [Yapily Webhooks API](https://apis.io/apis/yapily/yapily-webhooks-api/) — Webhook endpoints
+- [Yapily Hosted VRP Pages API](https://apis.io/apis/yapily/yapily-hosted-vrp-pages-api/) — Hosted Variable Recurring Payment Pages endpoints for payments products
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Yapily Webhooks](https://apis.io/asyncapis/yapily/yapily-webhooks/)
 
 #### Agentic access (1)
 
@@ -101,13 +108,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Yapily Agentic Access](https://apis.io/agentic-access/yapily/yapily-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Yapily Account](https://apis.io/schemas/yapily/yapily-account/)
 - [Yapily AccountBalance](https://apis.io/schemas/yapily/yapily-account-balance/)
+- [ApiResponseOfCreateTransactionsCategorisationRequest](https://apis.io/schemas/yapily/yapily-api-response-of-create-transactions-categorisation-request/)
+- [ApiResponseOfGetCategorisedTransactionsRequest](https://apis.io/schemas/yapily/yapily-api-response-of-get-categorised-transactions-request/)
 - [Yapily Consent](https://apis.io/schemas/yapily/yapily-consent/)
+- [GetCategoriesResponse](https://apis.io/schemas/yapily/yapily-get-categories-response/)
 - [Yapily Institution](https://apis.io/schemas/yapily/yapily-institution/)
 - [Yapily PaymentResponse](https://apis.io/schemas/yapily/yapily-payment-response/)
 - [Yapily Transaction](https://apis.io/schemas/yapily/yapily-transaction/)
@@ -204,24 +214,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.yapily.com/)
 - [Documentation](https://docs.yapily.com/)
 - [Getting started](https://docs.yapily.com/getting-started/overview)
+- [API reference](https://docs.yapily.com/api-reference/introduction)
 - [Pricing](https://www.yapily.com/pricing)
+- [Changelog](https://docs.yapily.com/resources/changelog)
 - [Blog](https://www.yapily.com/blog)
+- [Privacy policy](https://www.yapily.com/legal/privacy-policy)
 - [GitHub](https://github.com/yapily)
+- [Status](https://status.yapily.com/)
 
 ## API Evangelist rating
 
-**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 68.4 |
+| Contract quality | 74.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 18.4 |
+| Access clarity | 8.5 |
 
-**Agent readiness 37.0** — agent-ready
+**Agent readiness 36.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -246,8 +260,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.5** — Banking & Open Finance
+**Regulatory alignment 11.8** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/yapily/](https://apis.io/providers/yapily/).
 
