@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Yapily is a UK-headquartered Open Banking platform that exposes a single REST API across 2,000+ banks in the UK and 18+ European countries. The platform provides AISP (Account Information) and PISP (Payment Initiation) capabilities, Variable Recurring Payments (VRP), transaction enrichment (Data Plus), Account Validation, and Hosted Payment/Consent Pages. Yapily Connect Ltd is FCA-authorised in the UK and Yapily Connect UAB is authorised by the Bank of Lithuania for EU coverage, allowing customers to launch without holding their own PSD2 permissions.
+Yapily provides a unified Open Banking API connecting to over 2,000 banks across the United Kingdom and Europe. The platform supports Account Information (AISP) and Payment Initiation (PISP) services, including variable recurring payments, transaction enrichment, and hosted consent pages. It is FCA‑authorised in the UK and regulated by the Bank of Lithuania for EU coverage, enabling enterprises to integrate banking data and payments without holding their own PSD2 licences. countries. The platform provides AISP (Account Information) and PISP (Payment Initiation) capabilities, Variable Recurring Payments (VRP), transaction enrichment (Data Plus), Account Validation, and Hosted Payment/Consent Pages. Yapily Connect Ltd is FCA-authorised in the UK and Yapily Connect UAB is authorised by the Bank of Lithuania for EU coverage, allowing customers to launch without holding their own PSD2 permissions.
 
 **Areas:** Open Banking · AISP · PISP · Payments · Account Information · Variable Recurring Payments · Financial Services · PSD2 · FCA · Berlin Group · United Kingdom · Europe
 
@@ -108,7 +108,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Yapily Agentic Access](https://apis.io/agentic-access/yapily/yapily-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
@@ -118,7 +118,12 @@ The data models the API reads and writes.
 - [ApiResponseOfGetCategorisedTransactionsRequest](https://apis.io/schemas/yapily/yapily-api-response-of-get-categorised-transactions-request/)
 - [Yapily Consent](https://apis.io/schemas/yapily/yapily-consent/)
 - [GetCategoriesResponse](https://apis.io/schemas/yapily/yapily-get-categories-response/)
+- [HostedVrpCommercialRiskDetails](https://apis.io/schemas/yapily/yapily-hosted-vrp-commercial-risk-details/)
+- [HostedVrpControlParameters](https://apis.io/schemas/yapily/yapily-hosted-vrp-control-parameters/)
+- [HostedVrpInitiationDetails](https://apis.io/schemas/yapily/yapily-hosted-vrp-initiation-details/)
 - [Yapily Institution](https://apis.io/schemas/yapily/yapily-institution/)
+- [Payee Details](https://apis.io/schemas/yapily/yapily-payee/)
+- [Payer Details](https://apis.io/schemas/yapily/yapily-payer/)
 - [Yapily PaymentResponse](https://apis.io/schemas/yapily/yapily-payment-response/)
 - [Yapily Transaction](https://apis.io/schemas/yapily/yapily-transaction/)
 
